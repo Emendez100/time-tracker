@@ -270,7 +270,7 @@
         "name": "CarpetaRegistros",
         "kind": "m",
         "expression": [
-          "\"C:\\Users\\X380 Yoga\\Downloads\\time-tracker\\datos_ejemplo\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]"
+          "\"C:\\TimeTracker\\datos_ejemplo\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]"
         ],
         "annotations": [
           {
